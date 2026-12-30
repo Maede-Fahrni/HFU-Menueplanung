@@ -31,3 +31,4 @@ Lokale Dateien sind führend; ChatGPT synchronisiert sie nicht automatisch. Mark
 
 ## Pflege
 Für jede Änderung Versionsstand in CHANGELOG.md nachführen. Upload-Dateien nach Änderungen neu erzeugen (optional mit scripts/sync_uploads.py). Keine Passwörter, API-Schlüssel oder privaten Ernährungsdaten in ein öffentliches Repository einchecken. Git optional: git init; git add .; git commit -m "Initiale Projektstruktur".
+# HFU-Menueplanung
