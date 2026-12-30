@@ -1,5 +1,5 @@
 # Projektauftrag – Menüplanung
-Status: Entwurf | Auftraggeber/Hauptverantwortlicher: [festlegen] | Projektleitung: [festlegen]
+Status: Entwurf | Auftraggeber/Hauptverantwortlicher: Martin | Projektleitung: Martin
 
 ## Ausgangslage und Ziel
 Für vier Personen soll eine gutbürgerliche Wochenplanung mit 14 Mahlzeiten, Rezepten und Einkaufsliste wiederverwendbar erstellt werden. Ein KI-Tool wird vorgängig empirisch verglichen.
