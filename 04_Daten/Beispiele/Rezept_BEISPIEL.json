@@ -1,0 +1,29 @@
+{
+  "status": "BEISPIEL",
+  "rezepte": [
+    {
+      "menue_id": "gschwellti-quark",
+      "menue": "Gschwellti mit Quark",
+      "personen": 4,
+      "zutaten": [
+        {
+          "zutat": "Kartoffeln",
+          "menge": 1000,
+          "einheit": "g",
+          "gruppe": "Früchte und Gemüse"
+        },
+        {
+          "zutat": "Quark",
+          "menge": 400,
+          "einheit": "g",
+          "gruppe": "Milchprodukte"
+        }
+      ],
+      "zubereitung": [
+        "Kartoffeln waschen und weich kochen.",
+        "Mit Quark servieren."
+      ],
+      "zeit_minuten": 30
+    }
+  ]
+}

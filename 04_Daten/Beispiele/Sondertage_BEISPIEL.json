@@ -1,0 +1,12 @@
+{
+  "status": "BEISPIEL",
+  "sondertage": [
+    {
+      "datum": "2027-12-24",
+      "mahlzeit": "Abendessen",
+      "menue": "Fondue Chinoise",
+      "menue_id": "fondue-chinoise",
+      "verbindlich": true
+    }
+  ]
+}

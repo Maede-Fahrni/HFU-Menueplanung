@@ -1,0 +1,11 @@
+{
+  "status": "BEISPIEL",
+  "bevorzugt": [
+    "Kartoffelgerichte",
+    "Teigwaren"
+  ],
+  "nicht_bevorzugt": [
+    "Rosenkohl"
+  ],
+  "ausgeschlossen": []
+}

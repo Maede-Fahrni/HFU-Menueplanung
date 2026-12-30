@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "status": "beispiel_nicht_freigegeben",
+  "aktiv": false,
+  "laden": "Migros (Beispiel)",
+  "reihenfolge": [
+    "Früchte und Gemüse",
+    "Brot und Backwaren",
+    "Fleisch und Fisch",
+    "Milchprodukte",
+    "Teigwaren und Reis",
+    "Konserven",
+    "Gewürze und Saucen",
+    "Tiefkühlprodukte",
+    "Getränke",
+    "Sonstiges"
+  ]
+}

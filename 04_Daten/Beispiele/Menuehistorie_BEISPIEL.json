@@ -1,0 +1,17 @@
+{
+  "status": "BEISPIEL_UNVOLLSTAENDIG",
+  "wochen": [
+    {
+      "startdatum": "2026-12-19",
+      "enddatum": "2026-12-25",
+      "menues": [
+        {
+          "datum": "2026-12-21",
+          "mahlzeit": "Mittagessen",
+          "menue_id": "aelplermagronen",
+          "menue": "Älplermagronen"
+        }
+      ]
+    }
+  ]
+}

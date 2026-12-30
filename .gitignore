@@ -1,0 +1,13 @@
+# Lokale Geheimnisse und persönliche Daten
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.DS_Store
+02_Vorgaben/Vorlieben.json
+04_Daten/Menuehistorie.json
+04_Daten/Aktuell*.json
+05_Ergebnisse/*
+09_ChatGPT_Upload/02_Vorlieben.json
+09_ChatGPT_Upload/04_*.json

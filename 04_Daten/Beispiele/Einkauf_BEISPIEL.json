@@ -1,0 +1,17 @@
+{
+  "status": "BEISPIEL",
+  "positionen": [
+    {
+      "zutat": "Kartoffeln",
+      "gruppe": "Früchte und Gemüse",
+      "gesamtmenge": 1000,
+      "einheit": "g",
+      "pro_gericht": [
+        {
+          "menue_id": "gschwellti-quark",
+          "menge": 1000
+        }
+      ]
+    }
+  ]
+}
