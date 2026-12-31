@@ -1,7 +1,7 @@
 # Testfälle
 
 | ID | Kriterium | Testdaten / Aktion | Erwartetes Ergebnis | Testart (Vorschlag) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | T01 | AK04 | Referenzdatum 29.12.2026 | Start 02.01.2027; Samstag-Grenzfall gemäss OP04 | Script/KI |
 | T02 | AK02 | Plan mit Datumsliste | 7 lückenlose Tage | Script |
 | T03 | AK02 | Plan mit Mahlzeiten | 14 Einträge, 2 pro Tag | Script |

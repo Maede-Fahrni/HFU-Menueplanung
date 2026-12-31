@@ -15,10 +15,10 @@ Im Vorfeld soll eine Evaluation der Vorschläge in verschiedenen Tools durchgef�
 
 ## Akzeptanzkriterien
 
-1. Die Vorschläge sind von Samstag bis Freitag geordnet und beinhalten jeweils ein Vorschlag für ein Mittag- sowie ein Abendessen. Ausnahme: Samstag und Sonntag enthalten ein Frühstück und ein Abendessen. 
+1. Die Vorschläge sind von Samstag bis Freitag geordnet und beinhalten jeweils ein Vorschlag für ein Mittag- sowie ein Abendessen. Ausnahme: Samstag und Sonntag enthalten ein Frühstück und ein Abendessen.
 2. Bei der Erstellung wird der nachfolgende Samstag als Startdatum genommen.
 3. Es sind keine Vorschläge aus den letzten zwei Wochen in der aktuellen Menüliste vorhanden.
 4. Die Vorschläge sind in einer Menüliste, einer Einkaufsliste und einer Rezeptliste als PDF vorhanden.
 5. Die Auswahl eines KI-Tools ist auf Basis einer Entscheidungsmatrix getroffen.
 6. Die Menüvorschläge der letzten zwei Wochen sind dokumentiert und stehen zum Abgleich der aktuellen Vorschläge bereit.
-7. Die Dokumentation der Praxisumsetzung ist vorhanden. 
+7. Die Dokumentation der Praxisumsetzung ist vorhanden.

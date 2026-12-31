@@ -9,9 +9,9 @@ Auf Basis von Aufgabe_reduziert.md, zwei echte oder eindeutig synthetische volls
 ## Nachweise
 
 | T | Kriterium | Bewertung 1–5 | Begründung / Datei | Datum |
-|---|---|---|---|---|
-| [offen] | [offen] | | | |
-Pro Tool und Kriterium eine Zeile. Dauer, Korrekturaufwand, Kosten, Einschränkungen dokumentieren.
+| --- | --- | --- | --- | --- |
+| [offen] | [offen] | [offen] | [offen] | [offen] |
+| Pro Tool und Kriterium eine Zeile.Dauer, Korrekturaufwand, Kosten, Einschränkungen dokumentieren. | | | | |
 
 ## Entscheid
 
