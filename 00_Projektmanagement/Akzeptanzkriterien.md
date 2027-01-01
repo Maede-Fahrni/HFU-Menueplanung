@@ -1,8 +1,9 @@
 # Akzeptanzkriterien
+
 Quelle: Aufgabe.docx (Aufgabe, zusätzliche Angaben, Akzeptanzkriterien).
 
 | ID | Kriterium | Test |
-|---|---|---|
+| --- | --- | --- |
 | AK01 | Vier Personen, gutbürgerliche Küche | T07,T08 |
 | AK02 | Samstag bis Freitag; 7 Tage und 14 Mahlzeiten | T02,T03 |
 | AK03 | Sa/So Frühstück und Abendessen; Mo–Fr Mittag- und Abendessen | T04,T05 |

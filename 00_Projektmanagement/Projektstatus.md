@@ -1,8 +1,9 @@
 # Projektstatus
+
 Stand: 29.12.2026
 
 | Arbeit | Status |
-|---|---|
+| --- | --- |
 | Aufgabenstellung übernommen | Vorhanden |
 | Projektstruktur und Vorlagen | Vorhanden |
 | ChatGPT-Projekt durch Nutzer eingerichtet | Offen |

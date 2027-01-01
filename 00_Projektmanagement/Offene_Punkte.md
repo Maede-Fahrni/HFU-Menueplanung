@@ -1,8 +1,9 @@
 # Offene Punkte und Entscheidungen
+
 Alle Einträge sind OFFEN. Vorschläge sind nicht freigegeben.
 
 | ID | Entscheidung | Vorschlag | Verantwortlich |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | OP01 | Wer testet? Manuell oder KI? | KI/Script prüft formale Regeln; Hauptverantwortlicher nimmt fachlich ab | [festlegen] |
 | OP02 | Wie weit dürfen negative Vorlieben ausschliessen? | Abneigung = nach Möglichkeit meiden; expliziter Ausschluss = verbindlich; ganze Gruppen nur nach Freigabe | Hauptverantwortlicher |
 | OP03 | Datenbank für selbstständige Eingaben je Person? | Eine JSON-Liste im MVP, Datenbank später evaluieren | Hauptverantwortlicher |
