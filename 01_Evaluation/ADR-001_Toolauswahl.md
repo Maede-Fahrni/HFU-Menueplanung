@@ -31,7 +31,7 @@ ChatGPT
 | Kosten | 5% | 4 | 4 | 4 | 4 |
 | Gewichtssumme / Punkte (0–100) | 100% | 97.00000000000001 | 97.00000000000001 | 80 | 80 |
 | Status |  | Bewertet | Bewertet | Bewertet | Bewertet |
-| Rang (nur bei vollständigem Vergleich) |  | 1 | 1 | 3 | 3 |
+| Rang (nur bei vollständigem Vergleich) | | 1 | 1 | 3 | 3 |
 
 ### Hinweise
 
@@ -49,4 +49,5 @@ Da ich bei ChatGPT bereits für Volumen bezahlt habe, werde ich dabei bleiben
 Dieser Entscheid hat keinen Einfluss auf den Datenschutz, die Abhängigkeiten, die Datei-/Skill-Funktionen und die App-Erweiterbarkeit.
 
 ## Freigabe
+
 Martin, 26.12.2026, ChatGPT
